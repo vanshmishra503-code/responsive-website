@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Viewport meta tag: without it, phones render the page at ~980px wide and zoom out -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brew &amp; Bloom Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="logo">Brew &amp; Bloom</a>
+
+      <!-- CSS-only hamburger menu (checkbox hack, no JavaScript) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Why Us</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Fresh coffee, <br>made with care.</h1>
+          <p>Small-batch roasts, warm pastries and a cozy corner to read, study or catch up with friends.</p>
+          <a href="#menu" class="btn">See our menu</a>
+        </div>
+        <img src="images/hero.svg" alt="Illustration of a steaming coffee cup" class="hero-img">
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <h2>Why people love us</h2>
+        <div class="grid-3">
+          <article class="card"><h3>Ethically sourced</h3><p>Beans bought directly from small farms and roasted fresh every week.</p></article>
+          <article class="card"><h3>Baked daily</h3><p>Croissants, muffins and cookies come out of the oven before we open.</p></article>
+          <article class="card"><h3>Free Wi-Fi</h3><p>Fast internet and plenty of charging points for long study sessions.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="menu">
+      <div class="container">
+        <h2>Popular on the menu</h2>
+        <div class="grid-4">
+          <div class="menu-item"><span class="price">₹180</span><h3>Cappuccino</h3><p>Espresso, steamed milk, silky foam.</p></div>
+          <div class="menu-item"><span class="price">₹220</span><h3>Cold Brew</h3><p>Steeped for 18 hours, served over ice.</p></div>
+          <div class="menu-item"><span class="price">₹150</span><h3>Masala Chai</h3><p>Spiced tea simmered with fresh ginger.</p></div>
+          <div class="menu-item"><span class="price">₹120</span><h3>Butter Croissant</h3><p>Flaky, golden and still warm.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container two-col">
+        <img src="images/about.svg" alt="Illustration of the café counter" class="about-img">
+        <div>
+          <h2>Our story</h2>
+          <p>Brew &amp; Bloom started as a tiny cart with one espresso machine. Today we are a neighbourhood café where students, freelancers and families meet every day.</p>
+          <p>Everything we serve is made in-house, from syrups to sandwiches. Stop by and say hello.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="contact">
+      <div class="container">
+        <h2>Get in touch</h2>
+        <form class="contact-form" action="#" method="post">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your name" required>
+            <input type="email" name="email" placeholder="Your email" required>
+          </div>
+          <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+          <button type="submit" class="btn">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h4>Brew &amp; Bloom</h4><p>Fresh coffee, made with care.</p></div>
+      <div><h4>Hours</h4><p>Mon–Fri: 8 AM – 9 PM<br>Sat–Sun: 9 AM – 10 PM</p></div>
+      <div><h4>Visit</h4><p>12 Garden Road<br>Pune, Maharashtra</p></div>
+    </div>
+    <p class="copy">© 2026 Brew &amp; Bloom Café</p>
+  </footer>
+
+</body>
+</html>

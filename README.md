@@ -34,7 +34,7 @@ A café landing page ("Brew & Bloom") built with a desktop layout and converted 
 Media queries, mobile/desktop-first design, viewport meta tag, flexbox, CSS grid, relative units (`%`, `rem`, `fr`), fluid images.
 
 ## Screenshots
-See the `screenshots/` folder for desktop and mobile views.
+See the `screenshots-task/` folder for desktop and mobile views.
 
 ## Author
 Vansh Mishra
